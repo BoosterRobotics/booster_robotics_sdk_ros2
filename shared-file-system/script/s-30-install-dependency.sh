@@ -29,5 +29,4 @@ pip install lark==1.2.2 || exit
 # closure_apt_get_install_package VAR_PACKAGE_NAME="python3-colcon-common-extensions"
 closure_apt_get_remove_package VAR_PACKAGE_NAME="gfortran-12"
 
-. /opt/ros/"${CUSTOM_ENV_ROS_SUFFIX}"/setup.sh
 . "${CUSTOM_ENV_PROJECT_DIRECTORY_PATH}"/shared-file-system/script/s-40-build-component.sh
