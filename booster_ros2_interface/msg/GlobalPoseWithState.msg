@@ -1,0 +1,3 @@
+geometry_msgs/PoseStamped global_pose
+string odom_state
+string relocalization_state
