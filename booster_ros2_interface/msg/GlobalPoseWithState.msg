@@ -1,3 +1,4 @@
-geometry_msgs/PoseStamped global_pose
+std_msgs/Header header
+geometry_msgs/Pose global_pose
 string odom_state
 string relocalization_state

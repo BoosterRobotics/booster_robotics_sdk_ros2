@@ -9,6 +9,7 @@ find_package(ament_cmake REQUIRED)
 find_package(rclcpp REQUIRED)
 find_package(geometry_msgs REQUIRED)
 find_package(rosidl_default_generators REQUIRED)
+find_package(std_msgs REQUIRED)
 
 # 生成消息文件
 rosidl_generate_interfaces(${PROJECT_NAME}
@@ -52,7 +53,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/Subtitle.msg"
   "srv/RpcService.srv"
   "srv/AgentService.srv"
-  DEPENDENCIES geometry_msgs
+  DEPENDENCIES geometry_msgs std_msgs
 )
 
 include("${CMAKE_CURRENT_SOURCE_DIR}/../.workflow/project-defined.cmake")
@@ -75,7 +76,7 @@ closure_import_install_project(default_install_none custom_install_env)
 
 
 # 导出依赖
-ament_export_dependencies(geometry_msgs rosidl_default_runtime)
+ament_export_dependencies(geometry_msgs std_msgs rosidl_default_runtime)
 ament_export_include_directories(include)
 
 ament_package()
