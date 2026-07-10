@@ -64,7 +64,7 @@ stages:
         hostGroupID:
           ID: u-24-aarch64-unknown-linux-gnu
           hostID:
-            - ceb50007-5022-4528-82f8-cac56fff1997
+#           - ceb50007-5022-4528-82f8-cac56fff1997
         script:
           - export CUSTOM_ENV_JOB_STAGE_STEP_NAME="step-build-24-aarch64-unknown-linux-gnu"
           - curl --silent --show-error --output s-70-closure-build-project.sh http://192.168.33.162:20103/file-build-storage/script/s-70-closure-build-project.sh
