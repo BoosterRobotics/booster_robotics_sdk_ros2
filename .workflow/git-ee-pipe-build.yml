@@ -65,6 +65,8 @@ stages:
           ID: u-24-aarch64-unknown-linux-gnu
           hostID:
 #           - ceb50007-5022-4528-82f8-cac56fff1997
+            - b8c44a03-2fdc-449e-b582-5b92c740fcb6
+            - 15d27cd4-7fb2-484d-ad03-b8552fc20701
         script:
           - export CUSTOM_ENV_JOB_STAGE_STEP_NAME="step-build-24-aarch64-unknown-linux-gnu"
           - curl --silent --show-error --output s-70-closure-build-project.sh http://192.168.33.162:20103/file-build-storage/script/s-70-closure-build-project.sh
