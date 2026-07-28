@@ -45,6 +45,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/RobotStatesMsg.msg"
   "msg/RobotStatusDdsMsg.msg"
   "msg/RobotReplayTrajID.msg"
+  "msg/TrainedTrajStatus.msg"
   "msg/Subtitle.msg"
   "srv/RpcService.srv"
   "srv/AgentService.srv"
