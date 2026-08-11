@@ -10,6 +10,7 @@ find_package(rclcpp REQUIRED)
 find_package(geometry_msgs REQUIRED)
 find_package(rosidl_default_generators REQUIRED)
 find_package(std_msgs REQUIRED)
+find_package(builtin_interfaces REQUIRED)
 
 # 生成消息文件
 rosidl_generate_interfaces(${PROJECT_NAME}
@@ -53,7 +54,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/Subtitle.msg"
   "srv/RpcService.srv"
   "srv/AgentService.srv"
-  DEPENDENCIES geometry_msgs std_msgs
+  DEPENDENCIES geometry_msgs std_msgs builtin_interfaces
 )
 
 include("${CMAKE_CURRENT_SOURCE_DIR}/../.workflow/project-defined.cmake")

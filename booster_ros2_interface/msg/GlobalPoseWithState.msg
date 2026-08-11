@@ -2,3 +2,4 @@ std_msgs/Header header
 geometry_msgs/Pose global_pose
 string odom_state
 string relocalization_state
+builtin_interfaces/Time localization_stamp
