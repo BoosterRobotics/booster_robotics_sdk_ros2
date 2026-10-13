@@ -25,3 +25,7 @@ float64[10] vyaw
 float64[10] goal_x
 float64[10] goal_y
 float64[10] goal_yaw
+
+# PosTrack policy selected by Stage: 0 = WALK, 1 = RUN.
+# Motion normalizes unknown values to WALK.
+uint8 motion_mode
