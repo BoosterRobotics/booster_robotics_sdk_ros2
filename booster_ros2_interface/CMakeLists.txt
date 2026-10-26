@@ -27,6 +27,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/RawBytesMsg.msg"
   "msg/Odometer.msg"
   "msg/FallDownState.msg"
+  "msg/GaitSpeedLimitsMsg.msg"
   "msg/RemoteControllerState.msg"
   "msg/HandActionStatus.msg"
   "msg/HandCommand.msg"
