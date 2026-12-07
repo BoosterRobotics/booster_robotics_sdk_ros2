@@ -50,4 +50,8 @@ Contributions of new message types or improvements to existing definitions are w
 
 ## License
 
-This project currently uses the default ROS 2 license. Please see the LICENSE file for details.
+This SDK is built on ROS 2 and adopts the [Apache License, Version 2.0](LICENSE)
+for its own code, in line with most core ROS 2 packages.
+
+The bundled nlohmann/json header is licensed under the
+[MIT License](booster_ros2_interface/include/booster_interface/booster_interface/third_party/nlohmann_json/LICENSE.MIT).

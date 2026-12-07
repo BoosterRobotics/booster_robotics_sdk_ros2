@@ -5,7 +5,7 @@
   <version>0.0.0</version>
   <description>low level pub sub example</description>
   <maintainer email="wuyuanye@boosterobotics.com">leo</maintainer>
-  <license>TODO: License declaration</license>
+  <license>Apache-2.0</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 
