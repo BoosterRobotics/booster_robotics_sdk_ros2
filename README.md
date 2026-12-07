@@ -50,4 +50,4 @@ Contributions of new message types or improvements to existing definitions are w
 
 ## License
 
-This project currently uses the default ROS 2 license. Please see the LICENSE file for details.
+This project is licensed under the [Apache License, Version 2.0](LICENSE).
